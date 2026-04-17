@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kai Kimhan - From Kailua to San Diego</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Kai Kimhan</div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#kailua" class="nav-link">Kailua Life</a>
+                <a href="#sdsu" class="nav-link">SDSU Journey</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#contact" class="nav-link">Connect</a>
+            </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Aloha, I'm Kai Kimhan</h1>
+            <p class="hero-subtitle">From the beaches of Kailua to the campus of San Diego State</p>
+            <p class="hero-description">Islander at heart, Aztec by choice, adventurer by nature</p>
+            <div class="hero-buttons">
+                <a href="#about" class="btn btn-primary">Get to Know Me</a>
+                <a href="#contact" class="btn btn-secondary">Let's Connect</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="image-placeholder">
+                <i class="fas fa-camera"></i>
+                <p>Your Photo Here</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>From Paradise to Purpose</h3>
+                    <p>Born and raised in Kailua, Oahu, I grew up with the Pacific Ocean as my backyard and the Koolau Mountains as my playground. The spirit of aloha isn't just a greeting for me – it's a way of life that shapes how I approach every relationship and opportunity.</p>
+                    
+                    <p>Currently pursuing my degree at San Diego State University, I'm bridging two worlds: the laid-back island lifestyle that taught me balance and community, and the dynamic academic environment that's pushing me to grow and discover my potential.</p>
+                    
+                    <div class="stats">
+                        <div class="stat">
+                            <h4>🏝️ 20+</h4>
+                            <p>Years in Paradise</p>
+                        </div>
+                        <div class="stat">
+                            <h4>🎓 SDSU</h4>
+                            <p>Current Student</p>
+                        </div>
+                        <div class="stat">
+                            <h4>🌊 Infinite</h4>
+                
